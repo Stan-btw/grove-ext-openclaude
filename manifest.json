@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "id": "openclaude",
+  "name": "OpenClaude",
+  "description": "Dedicated Claude Code-like coding-agent terminal window powered by OpenClaude",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-openclaude",
+  "category": "devops",
+  "icon": {
+    "lucide": "Terminal",
+    "sfSymbol": "terminal",
+    "emoji": "⚡"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "openclaude",
+    "claude",
+    "agent",
+    "coding",
+    "ai",
+    "terminal"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab"
+  ],
+  "dashboard": {
+    "section": "devops",
+    "label": "OpenClaude",
+    "order": 40,
+    "embedded": true,
+    "popoutWindowId": "openclaude"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-openclaude",
+        "title": "OpenClaude",
+        "subtitle": "Dedicated coding-agent terminal window",
+        "keywords": [
+          "openclaude",
+          "claude",
+          "agent",
+          "coding",
+          "terminal"
+        ],
+        "icon": {
+          "emoji": "⚡"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "openclaude"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "openclaude",
+      "label": "OpenClaude",
+      "width": 1000,
+      "height": 700,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
