@@ -66,7 +66,8 @@
       "label": "OpenClaude",
       "width": 1000,
       "height": 700,
-      "singleInstance": true
+      "singleInstance": true,
+      "frameless": true
     }
   ],
   "backend": {
